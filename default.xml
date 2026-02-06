@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- Remotes -->
+  <remote name="yocto" fetch="https://git.yoctoproject.org/" />
+  <remote name="github" fetch="https://github.com/" />
+
+  <!-- meta-raspberrypi -->
+  <project name="meta-raspberrypi" path="kas-raspberrypi" remote="yocto" revision="main" />
+
+  <!-- meta-openembedded -->
+  <project name="meta-openembedded" path="kas-openembedded" remote="yocto" revision="master" />
+
+  <!-- meta-arm (kas サポートあり) -->
+  <project name="meta-arm" path="kas-arm" remote="yocto" revision="master" />
+
+  <!-- meta-clang -->
+  <project name="meta-clang" path="kas-clang" remote="yocto" revision="master" />
+
+  <!-- meta-qt6 -->
+  <project name="meta-qt6" path="kas-qt6" remote="yocto" revision="master" />
+
+  <!-- meta-virtualization -->
+  <project name="meta-virtualization" path="kas-virtualization" remote="yocto" revision="master" />
+
+  <!-- meta-security -->
+  <project name="meta-security" path="kas-security" remote="yocto" revision="master" />
+
+  <!-- meta-mender (kas を積極利用) -->
+  <project name="mendersoftware/meta-mender" path="kas-mender" remote="github" revision="master" />
+
+  <!-- meta-balena (kas サポート) -->
+  <project name="balena-os/meta-balena" path="kas-balena" remote="github" revision="master" />
+
+  <!-- meta-tegra (NVIDIA) -->
+  <project name="OE4T/meta-tegra" path="kas-tegra" remote="github" revision="master" />
+
+  <!-- meta-intel -->
+  <project name="yocto/meta-intel" path="kas-intel" remote="github" revision="master" />
+
+  <!-- meta-rockchip -->
+  <project name="rockchip-linux/meta-rockchip" path="kas-rockchip" remote="github" revision="master" />
+
+  <!-- meta-renesas -->
+  <project name="renesas-rcar/meta-renesas" path="kas-renesas" remote="github" revision="master" />
+
+  <!-- meta-ti -->
+  <project name="TexasInstruments/meta-ti" path="kas-ti" remote="github" revision="master" />
+
+  <!-- meta-xilinx -->
+  <project name="Xilinx/meta-xilinx" path="kas-xilinx" remote="github" revision="master" />
+
+  <!-- meta-freescale -->
+  <project name="Freescale/meta-freescale" path="kas-freescale" remote="github" revision="master" />
+
+</manifest>
